@@ -21,8 +21,8 @@ ClusterBenchmark/
 ├── include/, src/         # C source for CONVERT (METIS -> binary CSR) and EVAL
 ├── Makefile               # Builds CONVERT and EVAL
 ├── paper/
-│   ├── manuscript_natcomm.tex   # Self-contained LaTeX manuscript (Nature Communications)
-│   ├── manuscript_natcomm.pdf   # Compiled manuscript PDF
+│   ├── main.tex                 # Self-contained LaTeX manuscript
+│   ├── main.pdf                 # Compiled manuscript PDF
 │   ├── naturemag.bst            # Bibliography style
 │   ├── data/                    # Processed CSVs consumed by manuscript plots
 │   └── scripts/
@@ -142,14 +142,14 @@ To regenerate all processed CSV files in `paper/data/` from the raw logs in `res
 python3 paper/scripts/process_results.py
 ```
 
-To compile the manuscript PDF (`paper/manuscript_natcomm.pdf`):
+To compile the manuscript PDF (`paper/main.pdf`):
 
 ```bash
 cd paper
-pdflatex manuscript_natcomm.tex
-bibtex manuscript_natcomm
-pdflatex manuscript_natcomm.tex
-pdflatex manuscript_natcomm.tex
+pdflatex main.tex
+bibtex main
+pdflatex main.tex
+pdflatex main.tex
 ```
 
 ## Benchmarked Solvers

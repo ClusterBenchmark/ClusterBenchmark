@@ -54,4 +54,5 @@ paper/*.cut
 paper/*.fdb_latexmk
 paper/*.fls
 paper/*.synctex.gz
-paper/manuscript_natcomm.bib
+paper/main.bib
+paper/arxiv_submission.tar.gz

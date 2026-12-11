@@ -1,4 +1,4 @@
-# Remaining Review Action Items — `manuscript_natcomm.tex`
+# Remaining Review Action Items — `main.tex`
 
 **Target Venue:** *Nature Communications*  
 **Last Updated:** 2026-11-26  
