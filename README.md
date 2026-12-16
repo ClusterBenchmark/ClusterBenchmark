@@ -1,3 +1,5 @@
+[![arXiv](https://img.shields.io/badge/arXiv-2612.18459-b31b1b.svg)](https://arxiv.org/abs/2612.18459)
+
 # From Heuristics to Graph Neural Networks: Benchmarking Modularity Maximization for Community Detection
 
 **Authors:** Adil Chhabra, Kenneth Langedal, and Christian Schulz
